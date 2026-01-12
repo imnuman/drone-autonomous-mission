@@ -1,0 +1,23 @@
+# Autonomous Drone Mission Control - Requirements
+
+# MAVLink communication
+pymavlink>=2.4.40
+mavproxy>=1.8.0
+
+# Utilities
+numpy>=1.24.0
+pyyaml>=6.0
+
+# AI integration (optional)
+opencv-python>=4.8.0
+# ultralytics>=8.0.0  # For YOLO fire detection
+
+# Video streaming
+# aiortc>=1.5.0  # For WebRTC
+# flask>=2.3.0  # For RTSP server
+
+# Geospatial
+pyproj>=3.6.0
+
+# Testing
+pytest>=7.4.0
