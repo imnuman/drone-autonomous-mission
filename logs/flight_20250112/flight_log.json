@@ -1,0 +1,23 @@
+{
+  "flight_id": "FL-20250112-001",
+  "date": "2025-01-12",
+  "duration_seconds": 847,
+  "distance_meters": 2340,
+  "max_altitude_meters": 45,
+  "waypoints_completed": 8,
+  "waypoints_total": 8,
+  "battery_start": 98,
+  "battery_end": 42,
+  "status": "completed",
+  "drone": {
+    "type": "quadcopter",
+    "frame": "x500",
+    "firmware": "PX4 1.14.0",
+    "gps": "u-blox M8N"
+  },
+  "conditions": {
+    "wind_speed_ms": 3.2,
+    "temperature_c": 24,
+    "visibility": "good"
+  }
+}
